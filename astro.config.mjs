@@ -17,7 +17,7 @@ const site = (
 // https://astro.build/config
 export default defineConfig({
   site,
-  trailingSlash: "always",
+  trailingSlash: "ignore",
   markdown: {
     rehypePlugins: [rehypeImageRows, rehypeCalloutTabs, rehypeAutoplayVideos],
   },
